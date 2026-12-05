@@ -1,2 +1,8 @@
 allowBuilds:
   esbuild: true
+
+# Versiones corregidas de dependencias transitivas de node-pg-migrate 7.9.1
+# (glob GHSA-5j98-mcp5-4vw2, cross-spawn GHSA-ghv9-86vm-4v8m), detectadas por Grype.
+overrides:
+  glob@~11.0.0: ^11.1.0
+  cross-spawn@^7.0.0: ^7.1.1
