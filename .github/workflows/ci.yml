@@ -11,7 +11,7 @@ name: Tickets CI
 
 on:
   push:
-    branches: [develop, ci/extras]
+    branches: [develop]
 
 permissions:
   contents: read
